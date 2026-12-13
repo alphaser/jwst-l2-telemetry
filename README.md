@@ -1,8 +1,8 @@
 # James Webb Space Telescope (JWST) — L2 Telemetry Dashboard
 
-Real-time flight telemetry and 2D synodic halo orbit visualizer for NASA's **James Webb Space Telescope (JWST)** at the Sun–Earth **L2 Lagrange point**, powered directly by the **NASA/JPL Horizons API**.
+Real-time flight telemetry and interactive 3D synodic halo orbit visualizer for NASA's **James Webb Space Telescope (JWST)** at the Sun–Earth **L2 Lagrange point**, powered directly by the **NASA/JPL Horizons API**.
 
-![JWST L2 Telemetry Dashboard](assets/dashboard_jwst_l2_halo.png)
+![JWST L2 Telemetry Dashboard](assets/dashboard_jwst_l2_halo_3d_1.png)
 
 ## Features
 
@@ -10,6 +10,16 @@ Real-time flight telemetry and 2D synodic halo orbit visualizer for NASA's **Jam
 - **True Mathematical L2 Distance:** Computes the instantaneous antisolar L2 position from the Sun–Earth Hill sphere factor rather than relying on a fixed $1.5\times 10^6\text{ km}$ approximation.
 - **2D Synodic Halo Orbit Plotter (`QPainter`):** Projects the last 180 days of trajectory into a rotating Sun–Earth–L2 synodic frame, stripping out Earth's annual solar revolution to display the true halo loop geometry.
 - **CLI Companion (`jwst_tracker.py`):** Lightweight terminal telemetry printout for headless environments or quick checks.
+
+## Visual Gallery
+
+| Dual Mode: JWST + Roman (Isometric 3D) | Dual Mode: Lateral Saddle Profile |
+| :---: | :---: |
+| ![Dual 3D Isometric](assets/dashboard_jwst_l2_halo_3d_1.png) | ![Dual 3D Lateral](assets/dashboard_jwst_l2_halo_3d_2.png) |
+
+| JWST 3D Inclined Halo Loop | Classic 2D Ecliptic Projection (v1.0.0) |
+| :---: | :---: |
+| ![JWST 3D Loop](assets/dashboard_jwst_l2_halo_3d_3.png) | ![JWST 2D Projection](assets/dashboard_jwst_l2_halo.png) |
 
 ## Project Structure
 
